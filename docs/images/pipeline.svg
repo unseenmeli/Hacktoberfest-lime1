@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-labelledby="t d">
+  <title id="t">Swipe data and AI architecture</title>
+  <desc id="d">Events from RA.co and TKT.ge are scraped, combined into one file, uploaded to InstantDB with the admin SDK, and shown as swipeable cards in the app. The app also calls a small Express API that asks Claude for a genre tag and an attendee guide; the API key stays on the server.</desc>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b12"/><stop offset="1" stop-color="#14122e"/></linearGradient></defs>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="1198" height="448" rx="22" fill="url(#bg)" stroke="#52525b" stroke-width="2"/>
+  <rect x="40" y="40" width="236" height="96" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+  <text x="60" y="74" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">RA.co</text>
+  <text x="60" y="98" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">Playwright finds event ids,</text>
+  <text x="60" y="120" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">GraphQL fetches details</text>
+  <rect x="40" y="156" width="236" height="96" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+  <text x="60" y="190" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">TKT.ge</text>
+  <text x="60" y="214" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">concerts from a JSON API</text>
+  <rect x="316" y="70" width="190" height="150" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+  <text x="336" y="104" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Combine</text>
+  <text x="336" y="128" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">combine-events.js</text>
+  <text x="336" y="150" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">one JSON file,</text>
+  <text x="336" y="172" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">tagged by source</text>
+  <rect x="546" y="70" width="190" height="150" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+  <text x="566" y="104" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Upload</text>
+  <text x="566" y="128" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">upload-events.js</text>
+  <text x="566" y="150" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">InstantDB admin SDK</text>
+  <text x="566" y="172" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">token from env</text>
+  <rect x="776" y="70" width="180" height="150" rx="16" fill="#18181b" stroke="#a78bfa" stroke-width="2"/>
+  <text x="796" y="104" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">InstantDB</text>
+  <text x="796" y="128" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">events with a</text>
+  <text x="796" y="150" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">unique eventId</text>
+  <rect x="996" y="70" width="164" height="150" rx="16" fill="#18181b" stroke="#4ade80" stroke-width="2"/>
+  <text x="1016" y="104" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Swipe app</text>
+  <text x="1016" y="128" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">live query of</text>
+  <text x="1016" y="150" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">events + likes</text>
+  <path d="M276 88 L310 120" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <path d="M276 204 L310 170" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <path d="M506 145 L540 145" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <path d="M736 145 L770 145" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <path d="M956 145 L990 145" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <rect x="40" y="300" width="330" height="110" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="60" y="334" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Secrets stay server-side</text>
+  <text x="60" y="357" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">the Anthropic API key lives on the</text>
+  <text x="60" y="379" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">API server, never in the app</text>
+  <rect x="430" y="300" width="300" height="110" rx="16" fill="#18181b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="450" y="334" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Claude</text>
+  <text x="450" y="358" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">Haiku: one-word genre tag</text>
+  <text x="450" y="380" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">Sonnet: short attendee guide</text>
+  <rect x="790" y="300" width="370" height="110" rx="16" fill="#18181b" stroke="#52525b" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="810" y="334" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">API server</text>
+  <text x="810" y="358" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">Express on Node</text>
+  <text x="810" y="380" font-size="14.5" font-weight="400" fill="#d4d4d8" text-anchor="start">/api/detect-genre · /api/analyze-event</text>
+  <path d="M1078 226 L1078 294" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <text x="1090" y="264" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="start">event details</text>
+  <path d="M784 355 L736 355" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <text x="24" y="436" font-size="12" font-weight="400" fill="#a1a1aa" text-anchor="start">Conceptual diagram</text>
+  </g>
+</svg>

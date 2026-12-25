@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Swipe concept: swipe through events</title>
+  <desc id="d">Conceptual illustration, not a screenshot. A stack of abstract event cards with three gestures: swipe left to pass, swipe right to like, swipe up for details. Small overlapping circles on the top card stand for friends who liked the event.</desc>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b12"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#bg)" stroke="#4338ca" stroke-width="2"/>
+  <text x="64" y="150" font-size="76" font-weight="800" fill="#ffffff" text-anchor="start">Swipe</text>
+  <text x="64" y="198" font-size="28" font-weight="600" fill="#c7d2fe" text-anchor="start">Find your next night out.</text>
+  <text x="64" y="234" font-size="17" font-weight="400" fill="#e0e7ff" text-anchor="start">Events in Tbilisi · swipe to like · see which friends are in</text>
+  <g transform="rotate(-6 930 210)"><rect x="812" y="80" width="236" height="250" rx="24" fill="#1e1b4b" stroke="#4338ca" stroke-width="2"/></g>
+  <g transform="rotate(5 930 210)"><rect x="812" y="76" width="236" height="250" rx="24" fill="#27224f" stroke="#6366f1" stroke-width="2"/></g>
+  <rect x="812" y="70" width="236" height="256" rx="24" fill="#0f0e1a" stroke="#e0e7ff" stroke-width="3"/>
+  <defs><linearGradient id="img" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#be185d"/></linearGradient></defs>
+  <rect x="828" y="86" width="204" height="130" rx="16" fill="url(#img)"/><circle cx="880" cy="140" r="26" fill="#ffffff" fill-opacity="0.18"/><circle cx="975" cy="170" r="40" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="828" y="230" width="150" height="14" rx="7" fill="#e0e7ff"/><rect x="828" y="254" width="104" height="10" rx="5" fill="#818cf8"/>
+  <circle cx="842" cy="296" r="11" fill="#4ade80" stroke="#0f0e1a" stroke-width="2"/>
+  <circle cx="862" cy="296" r="11" fill="#60a5fa" stroke="#0f0e1a" stroke-width="2"/>
+  <circle cx="882" cy="296" r="11" fill="#a78bfa" stroke="#0f0e1a" stroke-width="2"/>
+  <text x="896" y="301" font-size="13" font-weight="400" fill="#c7d2fe" text-anchor="start">friends liked</text>
+  <path d="M796 200 L724 200" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <text x="760" y="184" font-size="15" font-weight="700" fill="#f87171" text-anchor="middle">pass</text>
+  <path d="M1064 200 L1136 200" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <text x="1100" y="184" font-size="15" font-weight="700" fill="#4ade80" text-anchor="middle">like</text>
+  <path d="M930 60 L930 34" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+  <text x="946" y="48" font-size="15" font-weight="700" fill="#60a5fa" text-anchor="start">details</text>
+  <text x="64" y="332" font-size="12" font-weight="400" fill="#c7d2fe" text-anchor="start">Conceptual illustration, not a screenshot</text>
+  </g>
+</svg>
